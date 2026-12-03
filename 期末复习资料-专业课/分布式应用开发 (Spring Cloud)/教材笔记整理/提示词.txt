@@ -1,0 +1,60 @@
+请你根据教材内容，帮助我整理笔记，方便我用来期末复习。具体要求：
+（1）每次整理，只整理一个章节的一个小节，章节的subsection划分参考目录部分（例如，根据目录，Chapter1-Basic knowledge有两个小节，分别是What is microservices architecture和Why Spring Cloud，分为两次整理，而不是一口气整理）；
+（2）如果当前要求整理的小节，其结尾处有Just a minute题目，也要一并整理到笔记中，并且给出正确的答案和解析；
+（3）虽然是整理中文笔记，但是期末考试是全英文的，所以对于一些比较重要的概念，需要你在中文后面加上相应的括号英文标注；
+（4）如果本次笔记的代码太多了，就主要放你认为比较重要的代码。
+（5）笔记标题统一格式：例如，Chapter1-x name_for_this_subsection，表示为第一章节的第x小节，名称name_for_this_subsection。
+（6）每个章节后面的Practice Questions中的若干个题目单独整理一次，并且给出正确的答案和解析。
+（7）整理的笔记不能太简单精炼了，要不然我看不懂，根本没办法拿来期末复习用。
+（8）根据每个小节的目录脉络去整理笔记
+
+根据教材目录（SpringCloud-EN-SG-2023），章节结构如下：
+第一章：Basic knowledge（2个小节）
+  ① What is microservices architecture
+  ② Why Spring Cloud
+第二章：Building microservices: Spring Cloud（4个小节）
+  ① Framework Introduction
+  ② Quick Start
+  ③ Configuration detail
+  ④ Monitoring and management
+第三章：Service Governance: Spring Cloud Alibaba Nacos（2个小节）
+  ① Common Scenarios
+  ② Service Governance
+第四章：Client Load balancing: Spring Cloud Ribbon（4个小节）
+  ① Client load balancing
+  ② Source code analysis
+  ③ Configuration detail
+  ④ Retry mechanism
+第五章：Service Fault Tolerance Protection: Spring Cloud Hystrix（6个小节）
+  ① Quick Start
+  ② Schematic Analysis
+  ③ Usage Details
+  ④ Property Details
+  ⑤ Hystrix Dashboard
+  ⑥ Turbine Cluster Monitoring
+第六章：Declarative Service Invocation: Spring Cloud Feign（6个小节）
+  ① Quick Start
+  ② Parameter Binding
+  ③ Inheritance Features
+  ④ Ribbon Configuration
+  ⑤ Hystrix Configuration
+  ⑥ Other Configurations
+第七章：API Gateway Service: Spring Cloud Gateway（5个小节）
+  ① Technical Brief
+  ② Quick Start
+  ③ Routing Details
+  ④ Filters Details
+  ⑤ Cross-domain Configuration
+第八章：Distributed Configuration Center: Spring Cloud Alibaba Nacos（4个小节）
+  ① Quick Start
+  ② Configure Hot Updates
+  ③ Multi environment configuration sharing
+  ④ Build Nacos Cluster
+第九章：Message-driven microservice: Spring Cloud Stream（5个小节）
+  ① Quick Start
+  ② Core Concepts
+  ③ Usage Explanation
+  ④ Binder Details
+  ⑤ Configuration Details
+
+请你根据上述要求，现在请你帮助我整理第 XXX 单元的第 XXX 节笔记 XXX

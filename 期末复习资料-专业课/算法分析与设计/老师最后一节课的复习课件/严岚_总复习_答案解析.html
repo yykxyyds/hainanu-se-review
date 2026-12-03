@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>严岚 · 总复习 · 答案解析</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, "Microsoft YaHei", "PingFang SC", sans-serif; background: #f5f7fa; color: #1a1a2e; line-height: 1.8; }
+  .container { max-width: 920px; margin: 0 auto; padding: 20px; }
+  h1 { text-align: center; font-size: 28px; padding: 30px 0 5px 0; color: #1a1a2e; }
+  .subtitle { text-align: center; color: #666; font-size: 14px; margin-bottom: 30px; border-bottom: 2px solid #e0e0e0; padding-bottom: 20px; }
+
+  .hw-card { background: #fff; border-radius: 12px; box-shadow: 0 2px 12px rgba(0,0,0,0.08); margin-bottom: 28px; overflow: hidden; }
+  .hw-header { background: linear-gradient(135deg, #16213e, #0f3460); color: #fff; padding: 16px 24px; font-size: 18px; font-weight: 600; display: flex; align-items: center; gap: 10px; }
+  .hw-header .num { background: #e94560; border-radius: 50%; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 700; flex-shrink: 0; }
+  .hw-body { padding: 24px; }
+  .q-title { background: #f0f4ff; border-left: 4px solid #0f3460; padding: 10px 16px; margin-bottom: 16px; font-weight: 600; color: #0f3460; border-radius: 0 6px 6px 0; }
+  .step { margin: 12px 0; padding: 10px 16px; background: #fafbfc; border-left: 3px solid #e94560; border-radius: 0 6px 6px 0; }
+  .step-num { display: inline-block; background: #e94560; color: #fff; font-weight: 700; font-size: 13px; padding: 0 10px; border-radius: 10px; margin-right: 8px; }
+  .answer-box { background: #e8f5e9; border: 1px solid #c8e6c9; border-radius: 8px; padding: 12px 16px; margin: 10px 0; }
+  .answer-box .label { font-weight: 700; color: #2e7d32; }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 14px; }
+  th, td { border: 1px solid #d0d0d0; padding: 6px 10px; text-align: center; }
+  th { background: #0f3460; color: #fff; font-weight: 600; }
+  tr:nth-child(even) { background: #f8f9fa; }
+  tr.highlight { background: #fff3cd; }
+  .code-block { background: #1a1a2e; color: #e0e0e0; border-radius: 8px; padding: 14px 18px; font-family: "Consolas", "Courier New", monospace; font-size: 13px; line-height: 1.6; overflow-x: auto; margin: 10px 0; }
+  .code-block .comment { color: #6a9955; }
+  .code-block .kw { color: #569cd6; }
+  .code-block .num { color: #b5cea8; }
+  .tree-box { font-family: "Consolas", "Courier New", monospace; font-size: 13px; line-height: 1.4; white-space: pre; background: #f5f5f5; border-radius: 8px; padding: 12px; margin: 8px 0; overflow-x: auto; }
+  .tag { display: inline-block; font-size: 12px; padding: 0 8px; border-radius: 4px; margin-left: 8px; }
+  .tag-odd { background: #fff3e0; color: #e65100; }
+  .tag-even { background: #e3f2fd; color: #0d47a1; }
+  .tag-both { background: #f3e5f5; color: #6a1b9a; }
+  .tip-box { background: #fff8e1; border: 1px solid #ffe082; border-radius: 8px; padding: 12px 16px; margin: 10px 0; }
+  .tip-box .label { font-weight: 700; color: #f57f17; }
+  .matrix { display: inline-block; text-align: center; margin: 8px; }
+  .matrix-row { display: flex; }
+  .matrix-cell { width: 36px; height: 32px; border: 1px solid #ccc; display: flex; align-items: center; justify-content: center; font-size: 13px; font-family: monospace; }
+  .matrix-cell.header { background: #0f3460; color: #fff; font-weight: 700; }
+  .matrix-cell.dim { background: #e0e0e0; font-weight: 600; }
+  .matrix-cell.path { background: #c8e6c9; font-weight: 700; }
+  .warn { color: #c62828; font-weight: 600; }
+  ul, ol { padding-left: 24px; margin: 8px 0; }
+  li { margin: 4px 0; }
+  .mini-grid { display: grid; grid-template-columns: repeat(6, 40px); gap: 2px; margin: 10px auto; justify-content: center; }
+  .mini-grid .cell { width: 40px; height: 40px; border: 1px solid #999; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 600; }
+  .mini-grid .cell.L { background: #c8e6c9; }
+  .mini-grid .cell.X { background: #ffcdd2; color: #c62828; }
+  .mini-grid .cell.O { background: #bbdefb; color: #1565c0; }
+  .mini-grid .cell.Q { background: #fff9c4; color: #f57f17; font-weight: 700; }
+  @media (max-width: 600px) { .container { padding: 10px; } .hw-body { padding: 14px; } .mini-grid { grid-template-columns: repeat(6, 32px); } .mini-grid .cell { width: 32px; height: 32px; font-size: 12px; } }
+  .two-col { display: flex; gap: 20px; }
+  .two-col > div { flex: 1; }
+  @media (max-width: 700px) { .two-col { flex-direction: column; } }
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>📘 严岚 · 总复习 · 答案解析</h1>
+<p class="subtitle">《计算机算法设计与分析》· 海南大学 · 期末复习专用</p>
+
+<!-- ============================================================ -->
+<!-- 第一次作业 -->
+<div class="hw-card">
+  <div class="hw-header"><span class="num">1</span> 第一次作业 · KMP 模式匹配</div>
+  <div class="hw-body">
+
+    <div class="q-title">P71 第1题：写出模式 "abccac" 的 next 值计算过程</div>
+    <p><strong>定义</strong>：next[j] 表示当模式串第 j 位失配时，下一步用模式串第几位对齐文本继续比较。<br>
+    next[1] = 0（约定），next[j] = 最大相等前后缀长度 + 1（j ≥ 2）。</p>
+
+    <div class="step"><span class="step-num">Step 1</span> j=1 → next[1] = <strong>0</strong>（约定）</div>
+    <div class="step"><span class="step-num">Step 2</span> j=2，前缀子串 "a"，无相等前后缀 → next[2] = <strong>1</strong></div>
+    <div class="step"><span class="step-num">Step 3</span> j=3，子串 "ab"，前缀 {a}，后缀 {b}，无相等 → next[3] = <strong>1</strong></div>
+    <div class="step"><span class="step-num">Step 4</span> j=4，子串 "abc"，前缀 {a,ab}，后缀 {c,bc}，无相等 → next[4] = <strong>1</strong></div>
+    <div class="step"><span class="step-num">Step 5</span> j=5，子串 "abcc"，前缀 {a,ab,abc}，后缀 {c,cc,bcc}，无相等 → next[5] = <strong>1</strong></div>
+    <div class="step"><span class="step-num">Step 6</span> j=6，子串 "abcca"，前缀 {a,ab,abc,abcc}，后缀 {a,ca,cca,bcca}，最长相等为 "a"(长度1) → next[6] = 1+1 = <strong>2</strong></div>
+
+    <div class="answer-box">
+      <span class="label">✅ 最终 next 数组：</span>
+      <table style="max-width:500px;margin:8px auto;">
+        <tr><th>j</th><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td></tr>
+        <tr><th>模式</th><td>a</td><td>b</td><td>c</td><td>c</td><td>a</td><td>c</td></tr>
+        <tr><th>next[j]</th><td>0</td><td>1</td><td>1</td><td>1</td><td>1</td><td>2</td></tr>
+      </table>
+    </div>
+
+    <div class="tip-box">
+      <span class="label">💡 快速记忆：</span>
+      "abccac" 前4个字符全不同 → next=1；第5个'a'与开头'a'相同 → j=6的next回溯到开头+1=2。
+    </div>
+
+    <p style="margin-top:14px;color:#888;">注：P71 第2、5、6题具体题目未包含在PPT中，此处略。</p>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- 第二次作业 -->
+<div class="hw-card">
+  <div class="hw-header"><span class="num">2</span> 第二次作业 · 0/1 背包（动态规划）</div>
+  <div class="hw-body">
+    <div class="q-title">背包容量 C=10，共 5 个物品，求最大价值</div>
+
+    <p><strong>定义状态</strong>：dp[i][j] = 前 i 个物品中，容量为 j 时能获得的最大价值。</p>
+    <p><strong>动态规划函数</strong>：</p>
+    <div class="code-block">
+dp[i][j] = dp[i-1][j]                                    <span class="comment">// 不选第 i 个物品</span>
+dp[i][j] = max(dp[i][j], dp[i-1][j-w<sub>i</sub>] + v<sub>i</sub>)   <span class="comment">// 选第 i 个物品（j ≥ w<sub>i</sub>）</span>
+    </div>
+
+    <div class="two-col">
+      <div>
+        <p><span class="tag tag-odd">学号尾号为奇数</span></p>
+        <table>
+          <tr><th>物品</th><th>重量 w</th><th>价值 v</th></tr>
+          <tr><td>1</td><td>2</td><td>3</td></tr>
+          <tr><td>2</td><td>3</td><td>4</td></tr>
+          <tr><td>3</td><td>4</td><td>5</td></tr>
+          <tr><td>4</td><td>5</td><td>8</td></tr>
+          <tr><td>5</td><td>9</td><td>10</td></tr>
+        </table>
+      </div>
+      <div>
+        <p><span class="tag tag-even">学号尾号为偶数</span></p>
+        <table>
+          <tr><th>物品</th><th>重量 w</th><th>价值 v</th></tr>
+          <tr><td>1</td><td>3</td><td>6</td></tr>
+          <tr><td>2</td><td>4</td><td>8</td></tr>
+          <tr><td>3</td><td>5</td><td>9</td></tr>
+          <tr><td>4</td><td>2</td><td>3</td></tr>
+          <tr><td>5</td><td>1</td><td>3</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <!-- 奇数答案 -->
+    <details style="margin-top:16px;">
+    <summary style="cursor:pointer;font-weight:600;color:#0f3460;">▶ 奇数学号答案解析（点击展开）</summary>
+    <p style="margin-top:10px;"><strong>状态表 dp[0..5][0..10]：</strong></p>
+    <table>
+      <tr><th>i\j</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th></tr>
+      <tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+      <tr><td>1(w=2,v=3)</td><td>0</td><td>0</td><td>3</td><td>3</td><td>3</td><td>3</td><td>3</td><td>3</td><td>3</td><td>3</td><td>3</td></tr>
+      <tr><td>2(w=3,v=4)</td><td>0</td><td>0</td><td>3</td><td>4</td><td>4</td><td>7</td><td>7</td><td>7</td><td>7</td><td>7</td><td>7</td></tr>
+      <tr><td>3(w=4,v=5)</td><td>0</td><td>0</td><td>3</td><td>4</td><td>5</td><td>7</td><td>8</td><td>9</td><td>9</td><td>12</td><td>12</td></tr>
+      <tr><td>4(w=5,v=8)</td><td>0</td><td>0</td><td>3</td><td>4</td><td>5</td><td>8</td><td>8</td><td>11</td><td>12</td><td>13</td><td>15</td></tr>
+      <tr class="highlight"><td>5(w=9,v=10)</td><td>0</td><td>0</td><td>3</td><td>4</td><td>5</td><td>8</td><td>8</td><td>11</td><td>12</td><td>13</td><td><strong>15</strong></td></tr>
+    </table>
+    <div class="answer-box">
+      <span class="label">✅ 最大价值 = 15</span><br>
+      <strong>最优方案</strong>：选物品 2(w=3,v=4) + 物品 4(w=5,v=8) + 物品 1(w=2,v=3) = 总重10，总价值15。<br>
+      <small>或：物品4(w=5,v=8) + 物品3(w=4,v=5) + 物品1(w=2,v=3) → 重11超容量，不可行。</small>
+    </div>
+    </details>
+
+    <!-- 偶数答案 -->
+    <details style="margin-top:12px;">
+    <summary style="cursor:pointer;font-weight:600;color:#0f3460;">▶ 偶数学号答案解析（点击展开）</summary>
+    <p style="margin-top:10px;"><strong>状态表 dp[0..5][0..10]：</strong></p>
+    <table>
+      <tr><th>i\j</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th></tr>
+      <tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+      <tr><td>1(w=3,v=6)</td><td>0</td><td>0</td><td>0</td><td>6</td><td>6</td><td>6</td><td>6</td><td>6</td><td>6</td><td>6</td><td>6</td></tr>
+      <tr><td>2(w=4,v=8)</td><td>0</td><td>0</td><td>0</td><td>6</td><td>8</td><td>8</td><td>8</td><td>14</td><td>14</td><td>14</td><td>14</td></tr>
+      <tr><td>3(w=5,v=9)</td><td>0</td><td>0</td><td>0</td><td>6</td><td>8</td><td>9</td><td>9</td><td>14</td><td>15</td><td>17</td><td>17</td></tr>
+      <tr><td>4(w=2,v=3)</td><td>0</td><td>0</td><td>3</td><td>6</td><td>8</td><td>9</td><td>11</td><td>14</td><td>15</td><td>17</td><td>18</td></tr>
+      <tr class="highlight"><td>5(w=1,v=3)</td><td>0</td><td>3</td><td>3</td><td>6</td><td>9</td><td>11</td><td>12</td><td>14</td><td>17</td><td>18</td><td><strong>20</strong></td></tr>
+    </table>
+    <div class="answer-box">
+      <span class="label">✅ 最大价值 = 20</span><br>
+      <strong>最优方案</strong>：选物品 2(w=4,v=8) + 物品 3(w=5,v=9) + 物品 5(w=1,v=3) = 总重10，总价值20。<br>
+      <small>回溯：dp[5][10]=20 &gt; dp[4][10]=18 → 选5(1,3)；dp[4][9]=17=dp[3][9] → 不选4；dp[3][9]=17 &gt; dp[2][9]=14 → 选3(5,9)；dp[2][4]=8 &gt; dp[1][4]=6 → 选2(4,8)；dp[1][0]=0 → 结束。</small>
+    </div>
+    </details>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- 第三次作业 -->
+<div class="hw-card">
+  <div class="hw-header"><span class="num">3</span> 第三次作业 · 最小生成树 / 最短路径</div>
+  <div class="hw-body">
+    <div class="q-title">求解下图的最小生成树（学号奇数）和从 A 到 G 的最短路径（学号偶数）</div>
+
+    <p><strong>图结构</strong>（7 顶点 12 边）：</p>
+    <div class="code-block">
+        A ──12── B
+       / \        \
+     14   16      7
+     /      \     |
+    C───9───D──6──E
+     \     / \   / \
+      8   2   6 5   3
+       \ /     /    \
+        F──4──G   E──3──G
+         (F-G=4)
+        D──2──F
+        C──8──F
+    </div>
+
+    <table style="max-width:500px;margin:10px auto;">
+      <tr><th>边</th><td>A-B</td><td>A-C</td><td>A-D</td><td>B-D</td><td>B-E</td><td>C-D</td><td>C-F</td><td>D-E</td><td>D-F</td><td>E-F</td><td>E-G</td><td>F-G</td></tr>
+      <tr><th>权</th><td>12</td><td>14</td><td>16</td><td>7</td><td>10</td><td>9</td><td>8</td><td>6</td><td>2</td><td>5</td><td>3</td><td>4</td></tr>
+    </table>
+
+    <details>
+    <summary style="cursor:pointer;font-weight:600;color:#0f3460;">▶ 奇数学号：最小生成树（Kruskal算法）（点击展开）</summary>
+    <p style="margin-top:10px;"><strong>Kruskal 思路</strong>：边按权值从小到大排序，逐个加入，不成环则保留。</p>
+    <table>
+      <tr><th>步骤</th><th>边(权)</th><th>决策</th><th>已连通的顶点</th></tr>
+      <tr><td>1</td><td>D-F (2)</td><td>✅ 加入</td><td>{D,F}</td></tr>
+      <tr class="highlight"><td>2</td><td>E-G (3)</td><td>✅ 加入</td><td>{D,F}, {E,G}</td></tr>
+      <tr><td>3</td><td>F-G (4)</td><td>✅ 加入</td><td>{D,F,E,G}</td></tr>
+      <tr><td>4</td><td>E-F (5)</td><td>❌ 跳过（成环：E-F 在 {D,F,E,G} 内）</td><td>{D,F,E,G}</td></tr>
+      <tr><td>5</td><td>D-E (6)</td><td>❌ 跳过（成环）</td><td>{D,F,E,G}</td></tr>
+      <tr><td>6</td><td>B-D (7)</td><td>✅ 加入</td><td>{B,D,F,E,G}</td></tr>
+      <tr><td>7</td><td>C-F (8)</td><td>✅ 加入</td><td>{B,C,D,F,E,G}</td></tr>
+      <tr><td>8</td><td>C-D (9)</td><td>❌ 跳过（成环）</td><td>{B,C,D,F,E,G}</td></tr>
+      <tr><td>9</td><td>B-E (10)</td><td>❌ 跳过（成环）</td><td>{B,C,D,F,E,G}</td></tr>
+      <tr class="highlight"><td>10</td><td>A-B (12)</td><td>✅ 加入</td><td>{A,B,C,D,F,E,G} ← 全部连通！</td></tr>
+    </table>
+
+    <div class="answer-box">
+      <span class="label">✅ MST 总权值 = 2(D-F) + 3(E-G) + 4(F-G) + 7(B-D) + 8(C-F) + 12(A-B) = <strong>36</strong></span><br>
+      <strong>边集</strong>：D-F(2), E-G(3), F-G(4), B-D(7), C-F(8), A-B(12)
+    </div>
+    <div class="tip-box">
+      <span class="label">💡 验证</span>：7 个顶点，MST 应有 6 条边。恰好选了 6 条，权值 36。
+    </div>
+    </details>
+
+    <details>
+    <summary style="cursor:pointer;font-weight:600;color:#0f3460;">▶ 偶数学号：A → G 最短路径（Dijkstra算法）（点击展开）</summary>
+    <p style="margin-top:10px;"><strong>Dijkstra 从 A 出发</strong>：</p>
+    <table>
+      <tr><th>步</th><th>确定</th><th>B</th><th>C</th><th>D</th><th>E</th><th>F</th><th>G</th><th>说明</th></tr>
+      <tr><td>0</td><td>A</td><td>12</td><td>14</td><td>16</td><td>∞</td><td>∞</td><td>∞</td><td>初始化邻居</td></tr>
+      <tr><td>1</td><td><strong>B(12)</strong></td><td>✅</td><td>14</td><td>16→<strong>19</strong><br>(B经D=12+7)<br>不更新</td><td>22<br>(B经E=12+10)</td><td>∞</td><td>∞</td><td>挑最小：B(12)<br>更新D(19&gt;16),E(22)</td></tr>
+      <tr><td>2</td><td><strong>C(14)</strong></td><td>✅</td><td>✅</td><td>16→<strong>23</strong><br>(C经D=14+9)<br>不更新</td><td>22</td><td>22<br>(C经F=14+8)</td><td>∞</td><td>挑最小：C(14)<br>更新D(23&gt;16),F(22)</td></tr>
+      <tr><td>3</td><td><strong>D(16)</strong></td><td>✅</td><td>✅</td><td>✅</td><td>22→<strong>22</strong><br>(D经E=16+6)<br>相等不更新</td><td>22→<strong>18</strong><br>(D经F=16+2)</td><td>∞</td><td>挑最小：D(16)<br>更新E(22=22),F(18)</td></tr>
+      <tr><td>4</td><td><strong>F(18)</strong></td><td>✅</td><td>✅</td><td>✅</td><td>22</td><td>✅</td><td>22<br>(F经G=18+4)</td><td>挑最小：F(18)<br>更新G(22)</td></tr>
+      <tr><td>5</td><td><strong>E(22)</strong></td><td>✅</td><td>✅</td><td>✅</td><td>✅</td><td>✅</td><td>22→<strong>25</strong><br>(E经G=22+3)<br>不更新</td><td>挑：E(22)<br>G不更新</td></tr>
+      <tr><td>6</td><td><strong>G(22)</strong></td><td>✅</td><td>✅</td><td>✅</td><td>✅</td><td>✅</td><td>✅</td><td>全部确定</td></tr>
+    </table>
+    <div class="answer-box">
+      <span class="label">✅ A → G 最短距离 = 22</span><br>
+      <strong>路径</strong>：A → D → F → G（16 + 2 + 4 = 22）<br>
+      <small>或 A → C → F → G（14+8+4=26）❌ 更长 · A → B → D → F → G（12+7+2+4=25）❌</small>
+    </div>
+    </details>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- 第四次作业 -->
+<div class="hw-card">
+  <div class="hw-header"><span class="num">4</span> 第四次作业 · 二叉查找树 + 小根堆</div>
+  <div class="hw-body">
+    <div class="q-title">序列 [63, 58, 55, 90, 42, 70, 10, 45, 67, 83]</div>
+
+    <details>
+    <summary style="cursor:pointer;font-weight:600;color:#0f3460;">▶ （1）二叉查找树（BST）构造过程（点击展开）</summary>
+    <p><strong>规则</strong>：比当前节点小→左子树，大→右子树。</p>
+    <pre class="tree-box">
+① 插入63:        63
+② 插入58:       63
+                /
+              58
+③ 插入55:       63
+                /
+              58
+             /
+            55
+④ 插入90:       63
+                /  \
+              58   90
+             /
+            55
+⑤ 插入42:       63
+                /  \
+              58   90
+             /
+            55
+           /
+          42
+⑥ 插入70:       63
+                /  \
+              58   90
+             /    /
+            55   70
+           /
+          42
+⑦ 插入10:       63
+                /  \
+              58   90
+             /    /
+            55   70
+           /
+          42
+         /
+        10
+⑧ 插入45:       63
+                /  \
+              58   90
+             /    /
+            55   70
+           /
+          42
+         /  \
+        10  45
+⑨ 插入67:       63
+                /  \
+              58   90
+             /    /
+            55   70
+           /    /
+          42   67
+         /  \
+        10  45
+⑩ 插入83:       63
+                /  \
+              58   90
+             /    /
+            55   70
+           /    /  \
+          42   67  83
+         /  \
+        10  45
+    </pre>
+    <p><strong>查找数字 10 需要比较的节点</strong>：63 → 58 → 55 → 42 → 10（共 5 次比较）</p>
+    <div class="answer-box">
+      <span class="label">✅ 查找 10 的比较路径：</span> 63 → 58 → 55 → 42 → 10（5 次比较）
+    </div>
+    <p><strong>BST 查找时间复杂度</strong>：</p>
+    <ul>
+      <li>平均情况：O(log n)（树较平衡时）</li>
+      <li>最坏情况：O(n)（退化为链表，如升序插入）</li>
+    </ul>
+    </details>
+
+    <details>
+    <summary style="cursor:pointer;font-weight:600;color:#0f3460;">▶ （2）小根堆构造过程（点击展开）</summary>
+    <p><strong>小根堆性质</strong>：父节点 ≤ 子节点（完全二叉树）。</p>
+    <p><strong>方法</strong>：从最后一个非叶子节点（下标 n/2-1）开始向下调整。</p>
+    <p><strong>初始完全二叉树</strong>（按层序）：</p>
+    <pre class="tree-box">
+              63
+           /      \
+         58        55
+        /  \      /  \
+      90    42  70    10
+     /  \   /
+    45  67 83
+    </pre>
+    <p><strong>调整过程</strong>（从下标 4 开始）：</p>
+    <table>
+      <tr><th>步骤</th><th>调整节点</th><th>操作</th><th>堆状态（层序）</th></tr>
+      <tr><td>1</td><td>42 (idx=4)</td><td>42 与子节点 83 比较，42&lt;83 不动</td><td>[63,58,55,90,42,70,10,45,67,83]</td></tr>
+      <tr><td>2</td><td>90 (idx=3)</td><td>90 → 与较小的子节点 45 交换</td><td>[63,58,55,45,42,70,10,90,67,83]</td></tr>
+      <tr><td>3</td><td>55 (idx=2)</td><td>55 → 与较小的子节点 10 交换</td><td>[63,58,10,45,42,70,55,90,67,83]</td></tr>
+      <tr><td>4</td><td>58 (idx=1)</td><td>58 → 与较小的子节点 45 交换</td><td>[63,45,10,58,42,70,55,90,67,83]<br>→ 58 再与子节点 90,67 中较小的 67 比较，58&lt;67 停止</td></tr>
+      <tr class="highlight"><td>5</td><td>63 (idx=0)</td><td>63 → 与子节点 42,10 中较小的 10 交换<br>→ 63 再与子节点 70,55 中较小的 55 交换<br>→ 63&lt;83 停止</td><td><strong>[10,42,55,45,58,70,63,90,67,83]</strong></td></tr>
+    </table>
+    <div class="answer-box">
+      <span class="label">✅ 最终小根堆：</span> [10, 42, 55, 45, 58, 70, 63, 90, 67, 83]
+    </div>
+    <pre class="tree-box">
+              10
+           /      \
+         42        55
+        /  \      /  \
+      45   58    70   63
+     /  \   |
+    90  67 83
+    </pre>
+    <p><strong>堆排序时间复杂度</strong>：建堆 O(n)，每次调整 O(log n)，共 n 次 → <strong>O(n log n)</strong></p>
+    </details>
+
+    <details>
+    <summary style="cursor:pointer;font-weight:600;color:#0f3460;">▶ （3）BST vs 堆排序优缺点（通俗版）（点击展开）</summary>
+
+    <div style="margin:12px 0;padding:14px;background:#f0f4ff;border-radius:8px;">
+      <p style="font-weight:600;margin-bottom:8px;">先打一个比方：</p>
+      <p>🏛️ <strong>BST（二叉查找树）</strong> = 图书馆的<strong>索引卡片柜</strong></p>
+      <p style="padding-left:20px;">• 想找某本书 → 按字母顺序翻，很快（类似二分查找）<br>
+      • 想找"某个范围内的所有书" → 从 A 到 Z 走一遍中序遍历就行<br>
+      • 插入新书 → 找到正确位置插进去<br>
+      • 但如果书是按 <em>降序</em> 送的（Z→Y→X...），就全堆在左边→退化成一条链表</p>
+      <p style="margin-top:8px;">🏭 <strong>堆排序</strong> = 工厂的<strong>零件分拣机</strong></p>
+      <p style="padding-left:20px;">• 建堆 = 把所有零件倒进去，机器自动让<strong>最小的那个浮到最上面</strong><br>
+      • 每次取出最小零件 → 机器自动重新整理 → 再取下一个最小的<br>
+      • 保证稳定产出，不管来什么零件，效率都差不多<br>
+      • 但机器只认识"最小/最大"，你想找"中间某个范围的零件"——它做不到</p>
+    </div>
+
+    <table>
+      <tr><th></th><th>二叉查找树 (BST)</th><th>堆排序 / 堆</th></tr>
+      <tr><td>擅长的事</td><td><strong>查东西</strong> —— 找某个值、找某个范围、找前一个/后一个</td><td><strong>排顺序</strong> —— 每次取出最大/最小，稳定 O(n log n)</td></tr>
+      <tr><td>✅ 优点</td><td>
+        <ul>
+          <li>中序遍历 = 直接输出排好序的序列</li>
+          <li>支持范围查询（找 30~50 之间的所有数）</li>
+          <li>支持前驱/后继（比 42 大的最小数是谁？）</li>
+          <li>动态数据友好：频繁插入删除也保持有序</li>
+          <li>可以同时找最大和最小（最左和最右节点）</li>
+        </ul>
+      </td><td>
+        <ul>
+          <li>最坏情况也是 O(n log n)，不退化</li>
+          <li>原地排序，不需要额外空间</li>
+          <li>建堆只要 O(n)，很快</li>
+          <li>取最大/最小值非常快，就是根节点</li>
+        </ul>
+      </td></tr>
+      <tr><td>❌ 缺点</td><td>
+        <ul>
+          <li>最坏情况 O(n) —— 数据接近有序时退化为链表（但平衡树如 AVL/红黑树可解决）</li>
+          <li>需要额外存左右子节点指针</li>
+          <li>形状依赖插入顺序</li>
+        </ul>
+      </td><td>
+        <ul>
+          <li>不稳定排序（相等的元素可能换位）</li>
+          <li>范围查询麻烦 —— 想知道"30~50之间的数"，得把所有比50小的都取出来再筛</li>
+          <li>不支持前驱/后继查询</li>
+          <li>实际速度比快排慢（常数大）</li>
+          <li>只能高效取最大或最小，不能同时兼顾</li>
+        </ul>
+      </td></tr>
+      <tr><td>一句话总结</td><td><strong>适合"查"，不适合"排"</strong><br>适合需要频繁查找、范围搜索的场景</td><td><strong>适合"排"，不适合"查"</strong><br>适合只需要稳定排序、取最值的场景</td></tr>
+    </table>
+    </details>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- 第五次作业 -->
+<div class="hw-card">
+  <div class="hw-header"><span class="num">5</span> 第五次作业 · 快速排序 + 归并排序</div>
+  <div class="hw-body">
+    <div class="q-title">对序列 [63, 58, 55, 90, 42, 70, 10, 45, 67, 83] 排序</div>
+
+    <details>
+    <summary style="cursor:pointer;font-weight:600;color:#0f3460;">▶ （1）快速排序过程（点击展开）</summary>
+    <p><strong>策略</strong>：取第一个元素为 pivot（基准），<em>左指针找大、右指针找小，交换</em>。</p>
+    <table>
+      <tr><th>轮</th><th>pivot</th><th>数组状态（<span style="color:red">红色=已就位</span>）</th><th>操作</th></tr>
+      <tr><td>初始</td><td></td><td>[63, 58, 55, 90, 42, 70, 10, 45, 67, 83]</td><td></td></tr>
+      <tr><td>1</td><td>63</td><td>[<span style="color:red">45</span>, 58, 55, 10, 42, <span style="color:red">63</span>, 70, 90, 67, 83]</td><td>pivot=63放中间，左区&lt;63，右区&gt;63</td></tr>
+      <tr><td>2-左</td><td>45</td><td>[10, 42, <span style="color:red">45</span>, 55, 58]</td><td>左半区 [45,58,55,10,42]，pivot=45放好</td></tr>
+      <tr><td>2-右</td><td>70</td><td>[<span style="color:red">67</span>, <span style="color:red">70</span>, 90, 83]</td><td>右半区 [70,90,67,83]，pivot=70放好</td></tr>
+      <tr><td>3-左左</td><td>42</td><td>[<span style="color:red">10</span>, <span style="color:red">42</span>, 55]</td><td>[10,42] pivot=42放好</td></tr>
+      <tr><td>3-右右</td><td>90</td><td>[<span style="color:red">83</span>, <span style="color:red">90</span>]</td><td>[90,83] pivot=90放好</td></tr>
+      <tr><td>4</td><td>55,67,83</td><td>单个元素，自然有序</td><td></td></tr>
+      <tr class="highlight"><td>完成</td><td></td><td><strong>[10, 42, 45, 55, 58, 63, 67, 70, 83, 90]</strong></td><td>完全有序</td></tr>
+    </table>
+    </details>
+
+    <details>
+    <summary style="cursor:pointer;font-weight:600;color:#0f3460;">▶ （2）归并排序过程（点击展开）</summary>
+    <p><strong>策略</strong>：递归二分 → 分别排序 → 合并两个有序子序列。</p>
+    <div class="code-block" style="font-size:12px;">
+初始: [63, 58, 55, 90, 42, 70, 10, 45, 67, 83]
+                             ↓ 二分
+         [63, 58, 55, 90, 42]        [70, 10, 45, 67, 83]
+              ↓ 二分                        ↓ 二分
+    [63, 58, 55]    [90, 42]        [70, 10, 45]    [67, 83]
+        ↓ 二分         ↓ 二分           ↓ 二分         ↓ 二分
+   [63,58] [55]    [90] [42]      [70,10] [45]     [67] [83]
+     ↓ 二分                         ↓ 二分
+  [63] [58]                      [70] [10]
+                             ↓ 合并
+  [58,63] [55]    [42,90]     [10,70] [45]     [67,83]
+     ↓ 合并          ↓ 合并       ↓ 合并          ↓ 合并
+    [55,58,63]      [42,90]     [10,45,70]      [67,83]
+         ↓ 合并                      ↓ 合并
+       [42,55,58,63,90]       [10,45,67,70,83]
+                       ↓ 合并
+              [10, 42, 45, 55, 58, 63, 67, 70, 83, 90]
+    </div>
+    <div class="answer-box">
+      <span class="label">✅ 最终结果：</span> [10, 42, 45, 55, 58, 63, 67, 70, 83, 90]
+    </div>
+    </details>
+
+    <details>
+    <summary style="cursor:pointer;font-weight:600;color:#0f3460;">▶ （3）分治法思想 + 快排归并对比（点击展开）</summary>
+    <p><strong>分治法基本思想</strong>：</p>
+    <ol>
+      <li><strong>分解</strong>：将原问题分解为若干个规模较小、相互独立且与原问题形式相同的子问题</li>
+      <li><strong>解决</strong>：递归求解各子问题</li>
+      <li><strong>合并</strong>：将子问题的解合并为原问题的解</li>
+    </ol>
+    <table>
+      <tr><th></th><th>快速排序</th><th>归并排序</th></tr>
+      <tr><td>思想</td><td>选 pivot，划分左右</td><td>二分到底，合并有序</td></tr>
+      <tr><td>分"的时机</td><td>先划分，后递归</td><td>先递归，后合并</td></tr>
+      <tr><td>稳定性</td><td>不稳定</td><td>稳定</td></tr>
+      <tr><td>平均</td><td>O(n log n)</td><td>O(n log n)</td></tr>
+      <tr><td>最坏</td><td>O(n²)</td><td>O(n log n)</td></tr>
+      <tr><td>空间</td><td>O(log n) 栈空间</td><td>O(n) 辅助数组</td></tr>
+      <tr><td>常数</td><td>小，实际快</td><td>大，实际慢</td></tr>
+    </table>
+    </details>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- 第六次作业 -->
+<div class="hw-card">
+  <div class="hw-header"><span class="num">6</span> 第六次作业 · 最长公共子序列 + 时间复杂度</div>
+  <div class="hw-body">
+
+    <div class="q-title">（1）LCS：X=(a,b,c,b,d,b)，Y=(a,c,b,b,a,b,d,b,b)</div>
+
+    <p><strong>动态规划函数</strong>：</p>
+    <div class="code-block">
+            ⎧ 0                              i=0 或 j=0
+    L[i][j]=⎨ L[i-1][j-1] + 1                X[i]=Y[j]
+            ⎩ max(L[i-1][j], L[i][j-1])      否则
+    </div>
+    <p><strong>长度矩阵 L</strong>（6×9）：</p>
+    <table style="font-size:12px;">
+      <tr><th></th><th>0</th><th>a</th><th>c</th><th>b</th><th>b</th><th>a</th><th>b</th><th>d</th><th>b</th><th>b</th></tr>
+      <tr><th>0</th><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+      <tr><th>a</th><td>0</td><td class="path">1</td><td>1</td><td>1</td><td>1</td><td class="path">1</td><td>1</td><td>1</td><td>1</td><td>1</td></tr>
+      <tr><th>b</th><td>0</td><td>1</td><td>1</td><td class="path">2</td><td class="path">2</td><td>2</td><td class="path">2</td><td>2</td><td class="path">2</td><td class="path">2</td></tr>
+      <tr><th>c</th><td>0</td><td>1</td><td class="path">2</td><td>2</td><td>2</td><td>2</td><td>2</td><td>2</td><td>2</td><td>2</td></tr>
+      <tr><th>b</th><td>0</td><td>1</td><td>2</td><td class="path">3</td><td class="path">3</td><td>3</td><td class="path">3</td><td>3</td><td class="path">3</td><td class="path">3</td></tr>
+      <tr><th>d</th><td>0</td><td>1</td><td>2</td><td>3</td><td>3</td><td>3</td><td>3</td><td class="path">4</td><td>4</td><td>4</td></tr>
+      <tr><th>b</th><td>0</td><td>1</td><td>2</td><td class="path">3</td><td class="path">4</td><td>4</td><td class="path">4</td><td>4</td><td class="path">5</td><td class="path">5</td></tr>
+    </table>
+    <p><strong>搜索状态矩阵 S</strong>（↖=匹配，←=左大，↑=上大）：</p>
+    <div style="overflow-x:auto;">
+    <table style="font-size:13px;">
+      <tr><th></th><th>a</th><th>c</th><th>b</th><th>b</th><th>a</th><th>b</th><th>d</th><th>b</th><th>b</th></tr>
+      <tr><th>a</th><td>↖</td><td>←</td><td>←</td><td>←</td><td>↖</td><td>←</td><td>←</td><td>←</td><td>←</td></tr>
+      <tr><th>b</th><td>↑</td><td>←</td><td>↖</td><td>↖</td><td>←</td><td>↖</td><td>←</td><td>↖</td><td>↖</td></tr>
+      <tr><th>c</th><td>↑</td><td>↖</td><td>↑</td><td>↑</td><td>↑</td><td>↑</td><td>↑</td><td>↑</td><td>↑</td></tr>
+      <tr><th>b</th><td>↑</td><td>↑</td><td>↖</td><td>↖</td><td>←</td><td>↖</td><td>←</td><td>↖</td><td>↖</td></tr>
+      <tr><th>d</th><td>↑</td><td>↑</td><td>↑</td><td>↑</td><td>↑</td><td>↑</td><td>↖</td><td>↑</td><td>↑</td></tr>
+      <tr><th>b</th><td>↑</td><td>↑</td><td>↖</td><td>↖</td><td>←</td><td>↖</td><td>↑</td><td>↖</td><td>↖</td></tr>
+    </table>
+    </div>
+
+    <div class="answer-box">
+      <span class="label">✅ LCS 长度 = 5</span><br>
+      <strong>回溯路径</strong>（从右下角 ↖ 方向回溯）：<br>
+      (6,9) ↖ 取 b → (5,8) ↑ → (5,7) ↖ 取 d → (4,6) ↖ 取 b → (3,5) ↑ → (2,5) ← → (2,4) ↖ 取 b → (1,3) ← → (1,2) ← → (1,1) ↖ 取 a<br>
+      <strong>LCS 结果</strong>：<span style="font-size:18px;font-weight:700;color:#c62828;">a b b d b</span><br>
+      <small>（X 中取 a(1), b(2), b(4), d(5), b(6)；Y 中取 a(1), b(3), b(4), d(7), b(8)）</small>
+    </div>
+    <div class="tip-box">
+      <span class="label">💡 LCS 不唯一</span>：另一解为 a c b d b（长度也=5）。
+    </div>
+
+    <p><strong>时间复杂度</strong>：O(m·n) = 6×9 = 54</p>
+
+    <div class="q-title" style="margin-top:20px;">（2）求解递推式时间复杂度</div>
+
+    <p><strong>① T(n) = T(n/2) + n, T(1)=1</strong></p>
+    <div class="code-block">
+T(n) = T(n/2) + n
+T(n/2) = T(n/4) + n/2
+T(n/4) = T(n/8) + n/4
+...
+↓↓↓
+T(n) = n + n/2 + n/4 + n/8 + ... + 1
+     = n · (1 + 1/2 + 1/4 + ...) + 1
+     = n · [2 - (1/2)^{k-1}] ≈ <strong>O(n)</strong>
+
+<span class="comment">// 或按主定理：a=1, b=2, log_b a = 0, f(n)=n=Ω(n⁰·¹)
+// T(n) = O(n) (主定理情况3)</span>
+    </div>
+    <div class="answer-box"><span class="label">✅ T(n) = O(n)</span></div>
+
+    <p><strong>② T(n) = 2T(n/2) + 1, T(1)=1</strong></p>
+    <div class="code-block">
+T(n) = 2T(n/2) + 1
+     = 2[2T(n/4) + 1] + 1 = 4T(n/4) + 2 + 1
+     = 4[2T(n/8) + 1] + 2 + 1 = 8T(n/8) + 4 + 2 + 1
+     ...
+     = 2^k·T(1) + (2^{k-1} + 2^{k-2} + ... + 2 + 1)
+     = n·1 + (n - 1) = 2n - 1 = <strong>O(n)</strong>
+
+<span class="comment">// 主定理：a=2, b=2, log_b a = 1, f(n)=1 = O(n¹⁻¹)
+// T(n) = Θ(n)</span>
+    </div>
+    <div class="answer-box"><span class="label">✅ T(n) = O(n)</span></div>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- 第七次作业 -->
+<div class="hw-card">
+  <div class="hw-header"><span class="num">7</span> 第七次作业 · 二分查找 + 第 K 大</div>
+  <div class="hw-body">
+
+    <div class="q-title">（1）二分查找 35</div>
+    <p>L = [7, 14, 18, 21, 23, 29, 31, <strong>35</strong>, 38, 42, 46, 49, 52]（共 13 个元素）</p>
+    <table>
+      <tr><th>步骤</th><th>左(l)</th><th>右(r)</th><th>中间(mid)</th><th>L[mid]</th><th>与35比较</th><th>操作</th></tr>
+      <tr><td>1</td><td>0</td><td>12</td><td>6</td><td>31</td><td>31 &lt; 35</td><td>l = mid+1 = 7</td></tr>
+      <tr class="highlight"><td>2</td><td>7</td><td>12</td><td>9</td><td>42</td><td>42 &gt; 35</td><td>r = mid-1 = 8</td></tr>
+      <tr><td>3</td><td>7</td><td>8</td><td>7</td><td>35</td><td>== 35 ✅</td><td><strong>找到！</strong></td></tr>
+    </table>
+    <div class="answer-box"><span class="label">✅ 35 在索引 7（第8个元素），共比较 3 次</span></div>
+
+    <div class="q-title" style="margin-top:20px;">（2）快速排序求第 4 大的值</div>
+    <p>序列：[63, 58, 55, 90, 42, 70, 10, 45, 67, 83]</p>
+    <p><strong>思路</strong>：第 4 大的值在升序中为第 7 小（n-4+1=10-4+1=7）。用 Quick Select（部分快排，只递归包含第 k 小的一侧）。</p>
+    <table>
+      <tr><th>轮</th><th>pivot</th><th>划分后（<span style="color:red">已就位</span>）</th><th>pivot 位置</th><th>目标</th><th>递归方向</th></tr>
+      <tr><td>1</td><td>63</td><td>[45, 58, 55, 10, 42, <span style="color:red">63</span>, 70, 90, 67, 83]</td><td>5（第6小）</td><td>第7小</td><td>→ 右区递归</td></tr>
+      <tr><td>2</td><td>70</td><td>[<span style="color:red">67</span>, <span style="color:red">70</span>, 90, 83]</td><td>6+1=7... 等等</td><td></td><td></td></tr>
+    </table>
+    <div class="step"><span class="step-num">第1轮</span> pivot=63，划分后 [45,58,55,10,42,<span style="color:red">63</span>,70,90,67,83]，63在索引5（第6小）。目标为第7小，递归右半区。</div>
+    <div class="step"><span class="step-num">第2轮</span> 右半区 [70,90,67,83]，pivot=70，划分后 [<span style="color:red">67</span>,<span style="color:red">70</span>,90,83]。</div>
+    <div class="step"><span class="step-num">第3轮</span> 70在全局索引7（第8小），目标第7小在左 ← [67] 中。67在全局索引6 = <strong>第7小 = 第4大</strong>。</div>
+    <div class="answer-box">
+      <span class="label">✅ 第 4 大的值 = 67</span><br>
+      <small>验证：升序 [10,42,45,55,58,63,<strong>67</strong>,70,83,90] → 第7小 = 67 ✓<br>
+      从大到小：90(第1大) → 83(第2大) → 70(第3大) → <strong>67(第4大)</strong> ✓</small>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- 第八次作业 -->
+<div class="hw-card">
+  <div class="hw-header"><span class="num">8</span> 第八次作业 · 6 皇后（Las Vegas + 回溯）</div>
+  <div class="hw-body">
+    <div class="q-title">6皇后问题：Las Vegas 预置 3 个皇后 L，回溯法放置剩余 3 个</div>
+
+    <p><strong>初始棋盘</strong>（L = 预置合法位置）：</p>
+    <div class="mini-grid">
+      <div class="cell L">L</div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div>
+      <div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell L">L</div><div class="cell"></div><div class="cell"></div>
+      <div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div>
+      <div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div>
+      <div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div>
+      <div class="cell"></div><div class="cell L">L</div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div>
+    </div>
+
+    <p><strong>L 位置</strong>（行列从 0 开始）：(0,0), (1,3), (5,1)</p>
+
+    <details>
+    <summary style="cursor:pointer;font-weight:600;color:#0f3460;">▶ 回溯过程详解（点击展开）</summary>
+    <p><strong>分析各行的合法/不合法位置</strong>：</p>
+    <p>L 的攻击范围：列 {0,3,1}，↘ 对角线 {0,-2,4}，↗ 对角线 {0,4,6}</p>
+
+    <p><strong>行 2 分析</strong>：</p>
+    <div class="mini-grid">
+      <div class="cell X">X<br><small>列0</small></div><div class="cell X">X<br><small>列1</small></div><div class="cell X">X<br><small>↘=0</small></div><div class="cell X">X<br><small>列3</small></div><div class="cell X">X<br><small>↗=6</small></div><div class="cell O">O<br><small>✅</small></div>
+    </div>
+    <p>行 2 唯一合法位置：(2,5) → 放 Q₁</p>
+
+    <p><strong>行 3 分析（有 Q₁=(2,5)）</strong>：</p>
+    <div class="mini-grid">
+      <div class="cell X">X<br><small>列0</small></div><div class="cell X">X<br><small>列1</small></div><div class="cell O">O<br><small>✅</small></div><div class="cell X">X<br><small>列3</small></div><div class="cell X">X<br><small>↗=7</small></div><div class="cell X">X<br><small>列5</small></div>
+    </div>
+    <p>行 3 唯一合法位置：(3,2) → 放 Q₂</p>
+
+    <p><strong>行 4 分析（有 Q₁=(2,5) 和 Q₂=(3,2)）</strong>：</p>
+    <p>攻击范围扩展：列 {0,3,1,5,2}，↘ {0,-2,4,-3,1}，↗ {0,4,6,7,5}</p>
+    <div class="mini-grid">
+      <div class="cell X">X<br><small>列0</small></div><div class="cell X">X<br><small>列1</small></div><div class="cell X">X<br><small>列2</small></div><div class="cell X">X<br><small>列3</small></div><div class="cell X">X<br><small>↘=0</small></div><div class="cell X">X<br><small>列5</small></div>
+    </div>
+    <p>行 4 <strong>无合法位置</strong>！❌ → 回溯</p>
+
+    <p><strong>回溯到行 3</strong>，(3,2) 是唯一选择，没有其他可选位置 → 再回溯</p>
+    <p><strong>回溯到行 2</strong>，(2,5) 是唯一选择，没有其他可选 → 无解</p>
+
+    <div class="tip-box">
+      <span class="label">💡 结论</span>：当前 Las Vegas 预置的 3 个皇后 (0,0)(1,3)(5,1) 使得剩余 3 行无法放置 3 个互不攻击的皇后。<br>
+      <strong>Las Vegas + 回溯策略</strong>：当回溯法搜索失败时，Las Vegas 算法重新随机选取 3 个初始位置，再次尝试回溯。<br>
+      这样以"高概率"快速找到合法解，大幅降低标准回溯的 O(N!) 复杂度。
+    </div>
+    </details>
+
+    <div class="answer-box" style="margin-top:16px;">
+      <span class="label">✅ 放置过程标记结果：</span><br>
+      <table>
+        <tr><th>行</th><th>列0</th><th>列1</th><th>列2</th><th>列3</th><th>列4</th><th>列5</th><th>说明</th></tr>
+        <tr><td>0</td><td>L</td><td>X</td><td>X</td><td>X</td><td>X</td><td>X</td><td>预置</td></tr>
+        <tr><td>1</td><td>X</td><td>X</td><td>X</td><td>L</td><td>X</td><td>X</td><td>预置</td></tr>
+        <tr class="highlight"><td>2</td><td>X</td><td>X</td><td>X</td><td>X</td><td>X</td><td>O</td><td>→ 放 Q(2,5)</td></tr>
+        <tr class="highlight"><td>3</td><td>X</td><td>X</td><td>O</td><td>X</td><td>X</td><td>X</td><td>→ 放 Q(3,2)</td></tr>
+        <tr><td>4</td><td>X</td><td>X</td><td>X</td><td>X</td><td>X</td><td>X</td><td>☠ 死路</td></tr>
+        <tr><td>5</td><td>X</td><td>L</td><td>X</td><td>X</td><td>X</td><td>X</td><td>预置</td></tr>
+      </table>
+    </div>
+
+    <p style="margin-top:12px;"><strong>时间复杂度分析</strong>：</p>
+    <p>N 皇后问题中预先放置 M 个合法皇后后的回溯复杂度：</p>
+    <ul>
+      <li>标准回溯：O(N!)（每行尝试 N 列，剪枝后实际远小于 N!）</li>
+      <li>预置 M 个后：<strong>O((N-M)!)</strong> — 只需要放置剩余 N-M 个皇后</li>
+      <li>Las Vegas 概率算法以高概率选取合法初始位置，大幅降低搜索空间</li>
+      <li>例如 N=6, M=3：回溯搜索空间从 6!=720 降到 3!=6，降低约 99%</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Footer -->
+<div style="text-align:center;color:#999;font-size:13px;padding:30px 0 20px;">
+  ⚡ 基于严岚老师总复习 PPT 制作 · 答案解析仅供参考<br>
+  如发现数据提取错误，请以原题数据为准。
+</div>
+
+</div>
+</body>
+</html>
